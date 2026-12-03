@@ -1,0 +1,13 @@
+{
+  "id": "/devolucao-pedidos/",
+  "name": "Devolução de Pedidos - TC Solutions",
+  "short_name": "Devolução",
+  "start_url": "/devolucao-pedidos/",
+  "scope": "/devolucao-pedidos/",
+  "display": "standalone",
+  "background_color": "#0A2540",
+  "theme_color": "#0A2540",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
